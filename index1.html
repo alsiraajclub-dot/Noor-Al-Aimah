@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#B5E8CC">
+<title>نور الأئمة</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&family=Lalezar&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!-- شاشة البداية -->
+<div id="splash">
+  <div id="flash"></div>
+  <div class="lw"><img id="logo" src="logo.jpg" alt="نور الأئمة"></div>
+  <button id="go" class="b">ابدأ اللعب ✨</button>
+</div>
+
+<!-- القائمة الرئيسية + المراحل -->
+<section id="home" class="scr">
+  <div class="bar">
+    <span class="chip">⭐ <b id="st">0</b></span>
+    <span class="chip">🪙 <b id="co">0</b></span>
+    <span class="chip">💡 <b id="hi">0</b></span>
+    <button id="sn" class="chip" type="button" aria-label="الصوت">🔊</button>
+  </div>
+  <img id="logo2" src="logo.jpg" alt="" class="logo2">
+  <div id="lvs"></div>
+  <p class="credit">تم تصميم هذه اللعبة بواسطة: عمار عبد الله العبد الله كمصمم ومطور للعبة.</p>
+</section>
+
+<!-- شاشة اللعب -->
+<section id="game" class="scr">
+  <div class="bar">
+    <button id="back" class="chip" type="button">➜ القائمة</button>
+    <b id="gt" class="ttl"></b>
+    <button id="hint" class="chip" type="button">💡</button>
+  </div>
+  <div id="q" class="q"></div>
+  <div id="gb"></div>
+</section>
+
+<div id="md" class="md"><div id="mc" class="mc"></div></div>
+<div id="ts" class="ts"></div>
+<canvas id="cv"></canvas>
+<script src="app.js"></script>
+</body>
+</html>
+<!-- تم تصميم هذه اللعبة بواسطة: عمار عبد الله العبد الله كمصمم ومطور للعبة. -->
